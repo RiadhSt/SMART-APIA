@@ -41,36 +41,6 @@
 *   نشر التطبيق على سحابة Streamlit Cloud وربطه بمستودع GitHub للتحديث المستمر.
 
 ---
-
-## 📖 التشغيل المحلي (Local Setup)
-
-1. **تحميل المشروع:**
-   ```bash
-   git clone [https://github.com/your-username/apia-expert.git](https://github.com/your-username/apia-expert.git)
-   cd apia-expert
-
-
-تثبيت المكتبات:
-
-Bash
-pip install -r requirements.txt
-
-
-3. **إعداد المفاتيح:**
-   أنشئ ملفاً في المسار `.streamlit/secrets.toml` وأضف مفتاحك الخاص بـ Gemini:
-   ```toml
-   GEMINI_API_KEY = "YOUR_API_KEY_HERE"
-   
-
-
-تشغيل التطبيق:
-
-Bash
-streamlit run app.py
-
-
----
-
 ## ⚠️ إخلاء مسؤولية
 هذا التطبيق هو أداة إرشادية وتجريبية مطورة لصالح وكالة APIA. الإجابات المقدمة لا تعوض الاستشارة المباشرة لمصالح الوكالة ولا تعتبر التزاماً رسمياً. يُرجى دائماً التثبت من النصوص القانونية والوثائق الأصلية.
 
